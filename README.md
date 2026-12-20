@@ -28,7 +28,7 @@ Public activity on this account.
 
 ## Speaking
 
-11 talks across Latin America, Europe, the United States, and Asia. Decks at [slides.0vas.com](https://slides.0vas.com).
+11 talks across Latin America, Europe, the United States, and Asia. [Browse my decks on slAIdes](https://slides.0vas.com/?lang=en).
 
 <table width="100%">
 <tr>
@@ -97,6 +97,6 @@ Public activity on this account.
 - [quadrant-dev-prompt-engineering](https://github.com/0vas/quadrant-dev-prompt-engineering) — prompt engineering framework
 - [migrator-azdevops-wiki-to-github](https://github.com/0vas/migrator-azdevops-wiki-to-github) — Azure DevOps wiki to GitHub Wiki
 - [enterprise-repository-bridge](https://github.com/0vas/enterprise-repository-bridge) — copy repos across private organizations
-- [slides-builder](https://github.com/0vas/slides-builder) — decks as code, published at [slides.0vas.com](https://slides.0vas.com)
+- [slAIdes](https://github.com/0vas/slides) — create decks with AI agents, organize them in GitHub and [present from any browser](https://slides.0vas.com/?lang=en).
 
 Portfolio: [0vas.com](https://0vas.com)
