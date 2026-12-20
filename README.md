@@ -97,6 +97,6 @@ Public activity on this account.
 - [quadrant-dev-prompt-engineering](https://github.com/0vas/quadrant-dev-prompt-engineering) — prompt engineering framework
 - [migrator-azdevops-wiki-to-github](https://github.com/0vas/migrator-azdevops-wiki-to-github) — Azure DevOps wiki to GitHub Wiki
 - [enterprise-repository-bridge](https://github.com/0vas/enterprise-repository-bridge) — copy repos across private organizations
-- [slAIdes](https://github.com/0vas/slides) — create decks with AI agents, organize them in GitHub and [present from any browser](https://slides.0vas.com/?lang=en).
+- [slAIdes](https://github.com/0vas/slAIdes) — create decks with AI agents, organize them in GitHub and [present from any browser](https://slides.0vas.com/?lang=en).
 
 Portfolio: [0vas.com](https://0vas.com)
